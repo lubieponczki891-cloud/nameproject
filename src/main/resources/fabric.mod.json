@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "nameproject",
+  "version": "${version}",
+  "name": "Name Project",
+  "description": "Klientowy fałszywy nick – widzisz go tylko Ty.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.nameproject.NameProjectClient"] },
+  "mixins": ["nameproject.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.nameproject.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["EntityMixin", "PlayerListHudMixin", "ChatHudMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
